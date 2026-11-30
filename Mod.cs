@@ -24,6 +24,7 @@ namespace NaturalRegrowth
             Setting = new Setting(this);
             Setting.RegisterInOptionsUI();
             GameManager.instance.localizationManager.AddSource("en-US", new LocaleEN(Setting));
+            GameManager.instance.localizationManager.AddSource("zh-HANS", new LocaleZH(Setting));
             AssetDatabase.global.LoadSettings("NaturalRegrowth", Setting, new Setting(this));
 
             // System — runs in the simulation phase so it ticks with the game clock.
